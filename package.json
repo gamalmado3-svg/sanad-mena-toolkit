@@ -1,0 +1,29 @@
+{
+  "name": "sanad-mena-x402",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@hono/node-server": "^2.2.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  },
+  "dependencies": {
+    "@x402/core": "^2.35.0",
+    "@x402/evm": "^2.35.0",
+    "@x402/extensions": "^2.35.0",
+    "@x402/fetch": "^2.35.0",
+    "@x402/hono": "^2.35.0",
+    "hono": "^4.13.28",
+    "libphonenumber-js": "^1.13.19"
+  }
+}

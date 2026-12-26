@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sanad-mena-toolkit",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "vars": {
+    "X402_PAY_TO": "0xDB957b1E1b71549A742B7164E04d6930A097323b",
+    "X402_FACILITATOR_URL": "https://facilitator.payai.network",
+    "X402_NETWORK": "eip155:8453"
+  }
+}
